@@ -33,9 +33,11 @@ export default function App() {
 
           {/* Logo */}
           <a href="#home" className="flex items-center gap-2">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl brand-gradient text-xl font-bold text-white">
-              D
-            </div>
+            <img
+              src="/favicon.svg"
+              alt="Dev Stack Logo"
+              className="h-10 w-10 object-contain"
+            />
             <span className="brand-text text-2xl font-extrabold">
               Dev Stack
             </span>
@@ -147,19 +149,10 @@ export default function App() {
 
               <div className="relative overflow-hidden rounded-3xl border border-white bg-white p-3 shadow-2xl shadow-purple-100">
                 <img
-                  src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=85"
-                  alt="Developer workspace with computer and programming setup"
+                  src="/assets/banner-stack.png"
+                  alt="Dev Stack Builder Banner"
                   className="h-72 w-full rounded-2xl object-cover sm:h-96"
                 />
-
-                <div className="absolute bottom-7 left-7 right-7 rounded-2xl border border-white/70 bg-white/90 p-4 shadow-lg backdrop-blur">
-                  <p className="text-xs font-semibold uppercase tracking-wider text-pink-600">
-                    Your next big idea
-                  </p>
-                  <p className="mt-1 text-lg font-bold text-slate-800">
-                    Starts with the right stack.
-                  </p>
-                </div>
               </div>
             </div>
 
